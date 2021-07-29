@@ -41,7 +41,7 @@ Implementation provides the internal representation of a data structure. Impleme
 
 * Space Complexity − Memory usage of a data structure operation should be as little as possible.
 
-##Execution Time Cases
+## Execution Time Cases
 
 There are three cases which are usually used to compare various data structure's execution time in a relative manner.
 
@@ -51,7 +51,7 @@ There are three cases which are usually used to compare various data structure's
 
 * Best Case − This is the scenario depicting the least possible execution time of an operation of a data structure. If an operation takes ƒ(n) time in execution, then the actual operation may take time as the random number which would be maximum as ƒ(n).
 
-##Basic Terminology
+## Basic Terminology
 
 * Data − Data are values or set of values.
 
