@@ -1,7 +1,7 @@
-### ## # **Data Structure**
+**Data Structure**
 Data Structures are the programmatic way of storing data so that data can be used efficiently.
 
-# # Common problems that applications face now-a-days:
+Common problems that applications face now-a-days:
 * Data Search
 * Processor speed
 * Multiple requests
