@@ -24,4 +24,4 @@ Algorithm is a step-by-step procedure, which defines a set of instructions to be
 
 * Delete − Algorithm to delete an existing item from a data structure.
 
-# # # Interface
+## Interface
